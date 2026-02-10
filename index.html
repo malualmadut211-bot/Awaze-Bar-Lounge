@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Awaze Bar & Lounge</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: { 400: '#E6892E', 500: '#cf7a28', 600: '#b86b22', DEFAULT: '#E6892E' },
+              dark: { 900: '#121212', 800: '#1e1e1e', 700: '#2d2d2d' }
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Inter"', 'sans-serif'],
+              script: ['"Great Vibes"', 'cursive'],
+            },
+            animation: { 'float': 'float 6s ease-in-out infinite', 'fade-in': 'fadeIn 0.5s ease-out' },
+            keyframes: {
+              float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-20px)' } },
+              fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } }
+            }
+          }
+        }
+      }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-dark-900 text-neutral-100">
+    
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-dark-900/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-24">
+                <a href="index.html" class="flex-shrink-0 py-2">
+                    <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/ChatGPT%20Image%20Feb%208%2C%202026%2C%2004_03_29%20PM.png" alt="Awaze Bar & Lounge" class="h-20 w-auto object-contain"/>
+                </a>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link px-3 py-2 text-sm font-medium transition-all duration-300 uppercase tracking-widest text-neutral-400 hover:text-white">Home</a>
+                        <a href="menu.html" class="nav-link px-3 py-2 text-sm font-medium transition-all duration-300 uppercase tracking-widest text-neutral-400 hover:text-white">Menu</a>
+                        <a href="about.html" class="nav-link px-3 py-2 text-sm font-medium transition-all duration-300 uppercase tracking-widest text-neutral-400 hover:text-white">About Us</a>
+                        <a href="services.html" class="nav-link px-3 py-2 text-sm font-medium transition-all duration-300 uppercase tracking-widest text-neutral-400 hover:text-white">Services</a>
+                        <a href="reviews.html" class="nav-link px-3 py-2 text-sm font-medium transition-all duration-300 uppercase tracking-widest text-neutral-400 hover:text-white">Reviews</a>
+                        <a href="contact.html" class="nav-link px-3 py-2 text-sm font-medium transition-all duration-300 uppercase tracking-widest text-neutral-400 hover:text-white">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex flex-col items-end">
+                    <a href="tel:0980820825" class="bg-gold-400 hover:bg-gold-500 text-black px-6 py-2 rounded-md font-extrabold transition-all text-sm uppercase tracking-wider mb-1 shadow-lg shadow-gold-400/20">Call Now</a>
+                    <a href="tel:0980820825" class="text-gold-400 font-bold hover:text-white transition-colors text-sm">0980820825</a>
+                </div>
+
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-btn" class="inline-flex items-center justify-center p-2 rounded-md text-neutral-400 hover:text-white hover:bg-neutral-800 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                        <i data-lucide="x" class="w-6 h-6 hidden"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-dark-900 border-b border-white/10">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-neutral-300 hover:text-white hover:bg-neutral-800">Home</a>
+                <a href="menu.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-neutral-300 hover:text-white hover:bg-neutral-800">Menu</a>
+                <a href="about.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-neutral-300 hover:text-white hover:bg-neutral-800">About Us</a>
+                <a href="services.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-neutral-300 hover:text-white hover:bg-neutral-800">Services</a>
+                <a href="reviews.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-neutral-300 hover:text-white hover:bg-neutral-800">Reviews</a>
+                <a href="contact.html" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-neutral-300 hover:text-white hover:bg-neutral-800">Contact</a>
+                <div class="mt-4 flex flex-col items-center">
+                    <a href="tel:0980820825" class="block w-full text-center bg-gold-400 text-black px-6 py-3 rounded-md font-bold mb-2">Call Now</a>
+                    <a href="tel:0980820825" class="text-gold-400 font-bold text-lg">0980820825</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="animate-fade-in">
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center bg-[#0a0a0a] overflow-hidden pt-28">
+            <div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-gold-600/10 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-gold-600/10 rounded-full blur-[120px]"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6 text-center lg:text-left">
+                        <p class="font-script text-4xl md:text-5xl text-neutral-200 animate-slide-up">Sip, Savor, and Relax</p>
+                        <h1 class="text-5xl md:text-7xl font-serif font-bold text-white leading-tight animate-slide-up delay-100">
+                            Awaze <br /> <span class="text-gold-400">Bar & Lounge</span>
+                        </h1>
+                        <p class="text-neutral-200 font-medium text-lg max-w-lg mx-auto lg:mx-0 leading-relaxed animate-slide-up delay-200">
+                            Experience Juba's finest dining, dancing, and cozy nightlife. A trendy atmosphere awaits you.
+                        </p>
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4 animate-slide-up delay-300">
+                            <a href="menu.html" class="bg-gold-DEFAULT text-black px-8 py-4 rounded-lg font-bold hover:bg-gold-400 transition-all transform hover:scale-105 shadow-lg shadow-gold-500/20">Order Now</a>
+                            <a href="contact.html" class="text-white border border-white/20 hover:border-white px-8 py-4 rounded-lg font-medium transition-all">Book a Table</a>
+                        </div>
+                        <div class="pt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6 animate-slide-up delay-500">
+                            <div class="flex -space-x-4">
+                                <img src="https://i.pravatar.cc/100?img=1" alt="User" class="w-12 h-12 rounded-full border-2 border-dark-900" />
+                                <img src="https://i.pravatar.cc/100?img=5" alt="User" class="w-12 h-12 rounded-full border-2 border-dark-900" />
+                                <img src="https://i.pravatar.cc/100?img=8" alt="User" class="w-12 h-12 rounded-full border-2 border-dark-900" />
+                            </div>
+                            <div>
+                                <div class="text-white font-semibold">Our Happy Customers</div>
+                                <div class="flex items-center gap-1">
+                                    <i data-lucide="star" class="w-4 h-4 fill-gold-400 text-gold-400"></i>
+                                    <span class="text-neutral-300 text-sm">5.0 Star Rating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative animate-float hidden lg:block">
+                        <div class="relative z-10">
+                            <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/he.jpg.png" alt="Awaze Experience" class="w-full max-w-md mx-auto rounded-3xl shadow-2xl border border-white/5 object-cover" />
+                            <div class="absolute -bottom-6 -right-6 bg-dark-800/90 backdrop-blur-md p-4 rounded-2xl border border-white/10 shadow-xl max-w-[200px]">
+                                <div class="flex gap-3">
+                                    <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_e6ebfye6ebfye6eb.png" class="w-12 h-12 rounded-lg object-cover" alt="Drink" />
+                                    <div>
+                                        <div class="text-white text-sm font-bold">Best Sellers</div>
+                                        <div class="flex text-gold-400 text-xs gap-1">
+                                            <i data-lucide="star" class="w-2 h-2 fill-current"></i>
+                                            <i data-lucide="star" class="w-2 h-2 fill-current"></i>
+                                            <i data-lucide="star" class="w-2 h-2 fill-current"></i>
+                                            <i data-lucide="star" class="w-2 h-2 fill-current"></i>
+                                            <i data-lucide="star" class="w-2 h-2 fill-current"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:hidden relative mt-8">
+                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/he.jpg.png" alt="Awaze Experience" class="w-full rounded-2xl shadow-xl" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Bar -->
+        <section class="bg-neutral-900 py-12 border-b border-neutral-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="flex flex-col items-center group">
+                        <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-3 text-gold-400 group-hover:bg-gold-400 group-hover:text-black transition-colors">
+                            <i data-lucide="music" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Dancing & Live Vibes</h3>
+                    </div>
+                    <div class="flex flex-col items-center group">
+                        <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-3 text-gold-400 group-hover:bg-gold-400 group-hover:text-black transition-colors">
+                            <i data-lucide="utensils" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Food & Table Service</h3>
+                    </div>
+                    <div class="flex flex-col items-center group">
+                        <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-3 text-gold-400 group-hover:bg-gold-400 group-hover:text-black transition-colors">
+                            <i data-lucide="car" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Free Parking</h3>
+                    </div>
+                    <div class="flex flex-col items-center group">
+                        <div class="w-12 h-12 rounded-full bg-neutral-800 flex items-center justify-center mb-3 text-gold-400 group-hover:bg-gold-400 group-hover:text-black transition-colors">
+                            <i data-lucide="accessibility" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Wheelchair Accessible</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Sellers -->
+        <section class="py-20 bg-dark-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-gold-400 font-serif text-2xl mb-2">Our Favorites</h2>
+                    <h3 className="text-4xl md:text-5xl font-bold text-white font-serif">Best Sellers</h3>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 lg:gap-20">
+                    <!-- Food -->
+                    <div class="bg-neutral-900/50 p-8 rounded-2xl border border-white/5 hover:border-gold-400/30 transition-all">
+                        <div class="flex items-center mb-8">
+                            <div class="p-3 bg-gold-400/10 rounded-full mr-4">
+                                <i data-lucide="utensils" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <h4 class="text-2xl font-serif font-bold text-white">Food Highlights</h4>
+                        </div>
+                        <ul class="space-y-6">
+                            <li class="border-b border-neutral-800 pb-4 group">
+                                <a href="menu.html" class="flex items-center w-full">
+                                    <div class="w-12 h-12 rounded-full bg-neutral-800 mr-4 overflow-hidden border border-white/10 shrink-0">
+                                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_1zibb41zibb41zib.png" alt="Goat Choma" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                                    </div>
+                                    <div class="flex-1">
+                                        <span class="text-lg font-medium text-white block group-hover:text-gold-400 transition-colors">Goat Choma 1kg</span>
+                                        <span class="text-sm text-neutral-500">Tender, roasted perfection</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="border-b border-neutral-800 pb-4 group">
+                                <a href="menu.html" class="flex items-center w-full">
+                                    <div class="w-12 h-12 rounded-full bg-neutral-800 mr-4 overflow-hidden border border-white/10 shrink-0">
+                                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_1zibb41zibb41zib%20(1).png" alt="Tibs" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                                    </div>
+                                    <div class="flex-1">
+                                        <span class="text-lg font-medium text-white block group-hover:text-gold-400 transition-colors">Awaze Special Tibs</span>
+                                        <span class="text-sm text-neutral-500">Sizzling spicy beef cubes</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="border-b border-neutral-800 pb-4 group">
+                                <a href="menu.html" class="flex items-center w-full">
+                                    <div class="w-12 h-12 rounded-full bg-neutral-800 mr-4 overflow-hidden border border-white/10 shrink-0">
+                                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_1zibb41zibb41zib%20(2).png" alt="Fish" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                                    </div>
+                                    <div class="flex-1">
+                                        <span class="text-lg font-medium text-white block group-hover:text-gold-400 transition-colors">Whole Fish Grilled</span>
+                                        <span class="text-sm text-neutral-500">Fresh catch, herbs & spices</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="pb-2 group">
+                                <a href="menu.html" class="flex items-center w-full">
+                                    <div class="w-12 h-12 rounded-full bg-neutral-800 mr-4 overflow-hidden border border-white/10 shrink-0">
+                                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_1zibb41zibb41zib%20(3).png" alt="Pizza" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                                    </div>
+                                    <div class="flex-1">
+                                        <span class="text-lg font-medium text-white block group-hover:text-gold-400 transition-colors">Awaze Special Pizza</span>
+                                        <span class="text-sm text-neutral-500">House signature toppings</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Drinks -->
+                    <div class="bg-neutral-900/50 p-8 rounded-2xl border border-white/5 hover:border-gold-400/30 transition-all">
+                        <div class="flex items-center mb-8">
+                            <div class="p-3 bg-gold-400/10 rounded-full mr-4">
+                                <i data-lucide="heart" class="w-6 h-6 text-gold-400"></i>
+                            </div>
+                            <h4 class="text-2xl font-serif font-bold text-white">Drink Highlights</h4>
+                        </div>
+                        <ul class="space-y-6">
+                            <li class="border-b border-neutral-800 pb-4 group">
+                                <a href="menu.html" class="flex items-center w-full">
+                                    <div class="w-12 h-12 rounded-full bg-neutral-800 mr-4 overflow-hidden border border-white/10 shrink-0">
+                                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_e6ebfye6ebfye6eb.png" alt="Tequila" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                                    </div>
+                                    <div class="flex-1">
+                                        <span class="text-lg font-medium text-white block group-hover:text-gold-400 transition-colors">Tequila Sunrise</span>
+                                        <span class="text-sm text-neutral-500">Tequila, Orange Juice, Grenadine</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="border-b border-neutral-800 pb-4 group">
+                                <a href="menu.html" class="flex items-center w-full">
+                                    <div class="w-12 h-12 rounded-full bg-neutral-800 mr-4 overflow-hidden border border-white/10 shrink-0">
+                                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_e6ebfye6ebfye6eb%20(1).png" alt="Long Island" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                                    </div>
+                                    <div class="flex-1">
+                                        <span class="text-lg font-medium text-white block group-hover:text-gold-400 transition-colors">Long Island</span>
+                                        <span class="text-sm text-neutral-500">Vodka, Rum, Gin, Tequila, Triple Sec</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="border-b border-neutral-800 pb-4 group">
+                                <a href="menu.html" class="flex items-center w-full">
+                                    <div class="w-12 h-12 rounded-full bg-neutral-800 mr-4 overflow-hidden border border-white/10 shrink-0">
+                                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_e6ebfye6ebfye6eb%20(2).png" alt="Mojito" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                                    </div>
+                                    <div class="flex-1">
+                                        <span class="text-lg font-medium text-white block group-hover:text-gold-400 transition-colors">Classic Mojito</span>
+                                        <span class="text-sm text-neutral-500">White Rum, Mint, Lime, Soda</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="pb-2 group">
+                                <a href="menu.html" class="flex items-center w-full">
+                                    <div class="w-12 h-12 rounded-full bg-neutral-800 mr-4 overflow-hidden border border-white/10 shrink-0">
+                                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/Gemini_Generated_Image_e6ebfye6ebfye6eb%20(3).png" alt="Pina Colada" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                                    </div>
+                                    <div class="flex-1">
+                                        <span class="text-lg font-medium text-white block group-hover:text-gold-400 transition-colors">Pina Colada</span>
+                                        <span class="text-sm text-neutral-500">Rum, Coconut Cream, Pineapple</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12">
+                    <a href="menu.html" class="inline-block border border-gold-400 text-gold-400 px-10 py-3 rounded-full hover:bg-gold-400 hover:text-black transition-all uppercase tracking-widest text-sm font-bold">
+                        View Full Menu
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview -->
+        <section class="py-20 bg-neutral-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <h2 class="text-gold-400 font-serif text-2xl mb-2">Discover</h2>
+                        <h3 class="text-4xl md:text-5xl font-bold text-white font-serif mb-6">About Awaze</h3>
+                        <p class="text-neutral-400 mb-6 leading-relaxed">
+                            Welcome to Awaze Bar & Lounge, a premium destination in Juba. We pride ourselves on creating an atmosphere that is both cozy and trendy, perfect for solo dining, groups, and tourists alike.
+                        </p>
+                        <h4 class="text-white font-bold uppercase tracking-wider mb-4">Why Choose Us?</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i data-lucide="music" class="text-gold-400 mr-3 shrink-0 w-6 h-6"></i>
+                                <span class="text-neutral-300">Casual yet trendy nightlife vibe</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="utensils" class="text-gold-400 mr-3 shrink-0 w-6 h-6"></i>
+                                <span class="text-neutral-300">Exceptional dining and table service</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="car" class="text-gold-400 mr-3 shrink-0 w-6 h-6"></i>
+                                <span class="text-neutral-300">Convenient location with free parking</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-lucide="wine" class="text-gold-400 mr-3 shrink-0 w-6 h-6"></i>
+                                <span class="text-neutral-300">Wide selection of premium drinks</span>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <a href="about.html" class="text-gold-400 border-b border-gold-400 pb-1 hover:text-white hover:border-white transition-colors">Read More About Us</a>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="https://raw.githubusercontent.com/malualmadut211-bot/ai-studio-media/f5a75de573f4577ea3a5933c02a67359b1f74328/ab.jpg%20(2).png" alt="Awaze Vibe" class="rounded-lg shadow-2xl w-full h-auto" />
+                        <div class="absolute -bottom-6 -left-6 bg-dark-800 p-6 rounded-lg border border-gold-400/20 shadow-xl max-w-xs hidden md:block">
+                            <p class="font-serif text-gold-400 text-xl">"A vibe you won't forget."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Preview -->
+        <section class="py-16 bg-dark-900 border-y border-neutral-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-serif text-white text-center mb-12">Customer Reviews</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-neutral-800/40 p-6 rounded-xl border border-white/5">
+                        <div class="flex text-gold-400 mb-4 gap-1">
+                            <i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        </div>
+                        <p class="text-neutral-300 text-sm mb-4">"Absolutely stunning place. The vibe is unmatched in Juba!"</p>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 rounded-full bg-neutral-700 flex items-center justify-center text-xs font-bold mr-2">S</div>
+                            <span class="text-white text-sm font-bold">Sarah M.</span>
+                        </div>
+                    </div>
+                    <div class="bg-neutral-800/40 p-6 rounded-xl border border-white/5">
+                         <div class="flex text-gold-400 mb-4 gap-1">
+                            <i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        </div>
+                        <p class="text-neutral-300 text-sm mb-4">"Great food and even better drinks. Highly recommended."</p>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 rounded-full bg-neutral-700 flex items-center justify-center text-xs font-bold mr-2">J</div>
+                            <span class="text-white text-sm font-bold">John D.</span>
+                        </div>
+                    </div>
+                    <div class="bg-neutral-800/40 p-6 rounded-xl border border-white/5">
+                         <div class="flex text-gold-400 mb-4 gap-1">
+                            <i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        </div>
+                        <p class="text-neutral-300 text-sm mb-4">"Best spot for a weekend hang out. The music is perfect."</p>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 rounded-full bg-neutral-700 flex items-center justify-center text-xs font-bold mr-2">A</div>
+                            <span class="text-white text-sm font-bold">Alex K.</span>
+                        </div>
+                    </div>
+                    <div class="bg-neutral-800/40 p-6 rounded-xl border border-white/5">
+                         <div class="flex text-gold-400 mb-4 gap-1">
+                            <i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        </div>
+                        <p class="text-neutral-300 text-sm mb-4">"The service was exceptional, and the parking is so convenient."</p>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 rounded-full bg-neutral-700 flex items-center justify-center text-xs font-bold mr-2">M</div>
+                            <span class="text-white text-sm font-bold">Michael B.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-10">
+                    <a href="reviews.html" class="text-gold-400 hover:text-white underline underline-offset-4">See all reviews</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section class="bg-neutral-900 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-dark-900/50 rounded-xl overflow-hidden border border-white/5">
+                    <div class="grid md:grid-cols-2">
+                        <div class="p-8 lg:p-12 flex flex-col justify-center">
+                            <h2 class="text-gold-400 font-serif text-2xl mb-2">Book a Table</h2>
+                            <h3 class="text-3xl font-bold text-white font-serif mb-6">Reserve your spot for an unforgettable evening.</h3>
+                            <form id="reservation-form" class="space-y-4">
+                                <div class="relative">
+                                    <i data-lucide="user" class="absolute left-3 top-3.5 text-neutral-500 w-5 h-5"></i>
+                                    <input type="text" id="res-name" placeholder="Name" class="w-full bg-neutral-800 border border-neutral-700 text-white pl-10 pr-4 py-3 rounded-md focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400" />
+                                </div>
+                                <div class="relative">
+                                    <i data-lucide="phone" class="absolute left-3 top-3.5 text-neutral-500 w-5 h-5"></i>
+                                    <input type="tel" id="res-phone" placeholder="Phone" class="w-full bg-neutral-800 border border-neutral-700 text-white pl-10 pr-4 py-3 rounded-md focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400" />
+                                </div>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="relative">
+                                        <i data-lucide="calendar" class="absolute left-3 top-3.5 text-neutral-500 w-5 h-5"></i>
+                                        <input type="text" id="res-date" placeholder="mm/dd/yyyy" class="w-full bg-neutral-800 border border-neutral-700 text-white pl-10 pr-4 py-3 rounded-md focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400" />
+                                    </div>
+                                    <div class="relative">
+                                        <i data-lucide="clock" class="absolute left-3 top-3.5 text-neutral-500 w-5 h-5"></i>
+                                        <input type="text" id="res-time" placeholder="--:-- --" class="w-full bg-neutral-800 border border-neutral-700 text-white pl-10 pr-4 py-3 rounded-md focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400" />
+                                    </div>
+                                </div>
+                                <div class="relative">
+                                    <i data-lucide="users" class="absolute left-3 top-3.5 text-neutral-500 w-5 h-5"></i>
+                                    <select id="res-guests" class="w-full bg-neutral-800 border border-neutral-700 text-white pl-10 pr-4 py-3 rounded-md focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400 appearance-none">
+                                        <option>2 Guests</option>
+                                        <option>3 Guests</option>
+                                        <option>4 Guests</option>
+                                        <option>5+ Guests</option>
+                                    </select>
+                                </div>
+                                <button id="confirm-whatsapp" class="block w-full text-center bg-gold-400 text-black px-8 py-4 rounded-md font-extrabold hover:bg-gold-500 transition-colors uppercase tracking-wider mt-6 shadow-lg shadow-gold-400/20">
+                                    Confirm Booking via WhatsApp
+                                </button>
+                            </form>
+                        </div>
+                        <div class="h-full w-full min-h-[400px]">
+                            <iframe src="https://maps.google.com/maps?q=4.864570485943929,31.60070648148471&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0" allowFullScreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full h-full"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-neutral-800 text-neutral-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-serif text-white font-bold">Awaze Bar & Lounge</h3>
+                    <p class="text-sm leading-relaxed">A premium lounge experience in the heart of Juba. Great food, exceptional drinks, and a vibe you won't forget.</p>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-white font-bold uppercase tracking-wider text-sm">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="menu.html" class="hover:text-gold-400 transition-colors">Menu</a></li>
+                        <li><a href="contact.html" class="hover:text-gold-400 transition-colors">Reservations</a></li>
+                        <li><a href="about.html" class="hover:text-gold-400 transition-colors">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-gold-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-white font-bold uppercase tracking-wider text-sm">Find Us</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-gold-400 mr-2 shrink-0"></i>
+                            <span>12th Street, Juba, South Sudan</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="phone" class="w-5 h-5 text-gold-400 mr-2 shrink-0"></i>
+                            <a href="tel:0980820825" class="hover:text-white transition-colors">0980 820 825</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="mail" class="w-5 h-5 text-gold-400 mr-2 shrink-0"></i>
+                            <a href="mailto:awazejuba@gmail.com" class="hover:text-white transition-colors">awazejuba@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-white font-bold uppercase tracking-wider text-sm">Open Daily</h4>
+                    <div class="flex items-center text-sm">
+                        <i data-lucide="clock" class="w-5 h-5 text-gold-400 mr-2 shrink-0"></i>
+                        <span>11AM - Late</span>
+                    </div>
+                    <h4 class="text-white font-bold uppercase tracking-wider text-sm mt-6">Service Options</h4>
+                    <p class="text-sm">Dine-in · Takeout · Table service</p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="https://www.instagram.com/awazebar" target="_blank" class="text-neutral-400 hover:text-gold-400 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="https://www.facebook.com/awazebar/" target="_blank" class="text-neutral-400 hover:text-gold-400 transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="https://www.tiktok.com/@awaze.bar.lounge.juba" target="_blank" class="text-neutral-400 hover:text-gold-400 transition-colors">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.245V2h-3.445v13.672a2.896 2.896 0 0 1-5.201 1.743l-.002-.001.002.001a2.895 2.895 0 0 1 3.183-4.51v-3.5a6.329 6.329 0 0 0-5.394 10.692 6.33 6.33 0 0 0 10.857-4.424V8.687a8.182 8.182 0 0 0 4.773 1.526V6.79a4.831 4.831 0 0 1-1.003-.104z" /></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-neutral-900 mt-12 pt-8 text-center text-sm text-neutral-600">
+                <p>© 2026 Awaze Bar & Lounge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
